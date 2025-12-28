@@ -1,7 +1,12 @@
 # Instagram Stories – Frontend Assignment
+
 ## Overview
 
 A mobile-first Instagram-like Stories feature built using React and plain CSS, without any external libraries for core functionality. The focus is on UI behavior, interactions, and performance.
+
+## Demo Link
+
+[Live Demo](https://instagram-stories-mockup.vercel.app/)
 
 ## Features
 
