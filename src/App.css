@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  background: #121212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 490px;
+  min-width: 460px;
+  height: 100vh;
+  background: #f5f5f5;
+  overflow: hidden;
+  position: relative;
+  border-radius: 16px;
+}
+
+@media (max-width: 480px) {
+  .app {
+    max-width: 100%;
+    border-radius: 0;
+  }
+}
+
+.stories-row {
+  display: flex;
+  gap: 15px;
+  padding: 8px;
+  overflow-x: auto;
+}
+
+.story-item {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #ddd;
+}
+
+.story-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.story-viewer {
+  position: absolute;
+  inset: 0;
+  background: black;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-viewer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.close-btn {
+  position: absolute;
+  top: 18px;
+  right: 12px;
+  z-index: 30;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  font-size: 18px;
+}
+
+.tap-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: 20;
+}
+
+.tap-zone.left {
+  left: 0;
+}
+
+.tap-zone.right {
+  right: 0;
+}
+
+.progress-container {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.3);
+  z-index: 30;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 100%;
+  background: white;
+  transform-origin: left;
+  animation: progress 5s linear forwards;
+}
+
+@keyframes progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.story-slide {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.story-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.story-slide.no-anim {
+  animation: none;
+}
+
+.story-slide.next {
+  animation: slideNext 300ms ease-out forwards;
+}
+
+.story-slide.prev {
+  animation: slidePrev 300ms ease-out forwards;
+}
+
+@keyframes slideNext {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slidePrev {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
