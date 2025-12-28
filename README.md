@@ -1,16 +1,38 @@
-# React + Vite
+# Instagram Stories – Frontend Assignment
+## Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A mobile-first Instagram-like Stories feature built using React and plain CSS, without any external libraries for core functionality. The focus is on UI behavior, interactions, and performance.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Mobile-only responsive layout
 
-## React Compiler
+- Horizontally scrollable stories list with circular thumbnails
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Stories loaded from an external data file
 
-## Expanding the ESLint configuration
+- Fullscreen story viewer
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Tap-based navigation:
+
+  - Left → previous story
+
+  - Right → next story
+
+- Auto-advance after 5 seconds
+
+- Viewer closes after the last story
+
+- Progress bar synced with story duration
+
+- Instagram-style slide transitions (no animation on initial open)
+
+- Optimized image loading using lazy loading, async decoding, and preloading
+
+## Tech Stack
+
+- React (Functional Components & Hooks)
+
+- CSS (Flexbox & Animations)
+
+- No external libraries for core functionality
